@@ -106,14 +106,14 @@ export default {
                         Ideally, dont make your challenge too long. Levels that are deemed too long to be considered a challenge may be inelligible to place on the list, but these will be dealt on a case-to-case basis - just keep this in mind when making a challenge you are planning to submit to the list.
                     </p>
                     <p>
-                        Submit your level to be placed on the list by typing /submit in the #submissions channel in the discord and filling out the popup form.
+                        Submit your level to be placed on the list by typing /submit_full in the #submissions channel in the discord and filling out the popup form.
                     </p>
                     <h3>Record Submit Rules</h3>
                     <p>
-                        Clicks must be heard in all records. Completions that use CBF are not accepted. Your completion must have cheat indicator if you have mods. The endscreen and the attempt before completion attempt must be shown. Your CPS must be shown if you have mods. If you are on mobile and cant show clicks, then you must enable touch indicator.
+                        Clicks must be heard in all records. Completions that use CBF are accepted. Your completion must have cheat indicator if you have mods. The endscreen and the attempt before completion attempt must be shown. Your CPS must be shown if you have mods. If you are on mobile and cant show clicks, then you must enable touch indicator.
                     </p>
                     <p>
-                        Submit your record to be accepted in the #completions-platformer channel in the discord by pasting a link to the video of your completion.
+                        Submit your record to be accepted in the #completions-platformer channel in the GDCP discord server by pasting a link to the video of your completion.
                     </p>
                 </div>
             </div>
